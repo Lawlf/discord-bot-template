@@ -1,0 +1,8 @@
+node_modules
+.env
+*.log
+*.sqlite
+serverLogger/
+config/*.json
+rss/sentPostTitles.json
+.DS_Store
